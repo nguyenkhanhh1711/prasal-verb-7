@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phrasal Verbs – Part 7</title>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1650;--pk:#ff6fb5;--lv:#8c7ef0;--cr:#f7f3df;--soft:#4d4690;--glass:rgba(255,255,255,.5);--line:rgba(255,255,255,.7);--ok:#27996f;--no:#d63a6a;--g1:#ff9bd2;--g2:#c9a6f5;--g3:#a8a2f0;--g4:#f6a4d4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f7f3df;--soft:#d3c9f7;--glass:rgba(30,20,80,.55);--line:rgba(255,255,255,.2);--g1:#6a2a78;--g2:#3a2a7a;--g3:#2a2a78;--g4:#5a2a6e}}
+:root[data-theme="dark"]{--ink:#f7f3df;--soft:#d3c9f7;--glass:rgba(30,20,80,.55);--line:rgba(255,255,255,.2);--g1:#6a2a78;--g2:#3a2a7a;--g3:#2a2a78;--g4:#5a2a6e}
+*{box-sizing:border-box}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;color:var(--ink);font-family:'Jost',system-ui,sans-serif;overflow-x:hidden;background:linear-gradient(165deg,var(--g1) 0%,var(--g2) 36%,var(--g3) 62%,var(--g4) 100%);background-attachment:fixed}
+.grain{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.28;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;bottom:-150px;width:340px;height:340px;border-radius:50%;background:#ff77c0;filter:blur(34px);opacity:.75;animation:fl 11s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-24px) scale(1.06)}}
+.lt{position:absolute;animation:sw 9s ease-in-out infinite;transform:rotate(var(--r))}
+.lt i{position:absolute;left:50%;bottom:0;width:46%;height:92%;margin-left:-23%;border-radius:50% 50% 46% 46%/70% 70% 30% 30%;background:radial-gradient(ellipse at 50% 100%,#1c1650 0%,#6a5de0 22%,#f08fc8 48%,#f9f5dc 78%);transform-origin:50% 100%;filter:blur(1.5px)}
+@keyframes sw{50%{transform:rotate(calc(var(--r) + 6deg)) scale(1.04)}}
+.sp{position:absolute;color:var(--cr);animation:tw 4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.1;transform:scale(.6)}50%{opacity:.95;transform:scale(1.2) rotate(20deg)}}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:linear-gradient(90deg,var(--cr),var(--pk));z-index:30}
+#dots{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:10px}
+#dots button{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);background:transparent;padding:0;cursor:pointer;transition:.3s}#dots button.on{background:var(--ink);transform:scale(1.5)}
+.sec{position:relative;z-index:1;min-height:100vh;scroll-snap-align:start;max-width:840px;margin:0 auto;padding:64px 36px 40px 16px;display:flex;flex-direction:column;justify-content:center}
+.rv{opacity:0;transform:translateY(46px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.hero{justify-content:flex-end;padding-bottom:12vh}
+.cap{align-self:flex-end;font-size:clamp(11px,2.6vw,14px);letter-spacing:.2em;font-weight:500;margin-bottom:-2px}
+.big{font:400 clamp(52px,17vw,150px)/.9 'Italiana',serif;letter-spacing:-.01em;margin:0;text-transform:uppercase;animation:in 1.3s both}
+@keyframes in{from{opacity:0;transform:translateY(30px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}.chips span{padding:6px 14px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-weight:600;font-size:13.5px;backdrop-filter:blur(8px);animation:in .8s both}
+.pill{align-self:flex-start;padding:11px 26px;border-radius:99px;border:0;background:var(--ink);color:var(--cr);font:600 14px 'Jost';cursor:pointer;transition:.3s;letter-spacing:.06em}.pill:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(28,22,80,.35)}
+:root[data-theme="dark"] .pill{color:#1c1650}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill{color:#1c1650}}
+.no{font:400 52px 'Italiana',serif;opacity:.55;line-height:1}
+h2.t{font:700 clamp(24px,5.4vw,36px)/1.15 'Cormorant Garamond',serif;margin:.1em 0 .1em}
+.sub{color:var(--soft);margin:0 0 12px;letter-spacing:.14em;font-size:12px;font-weight:600;text-transform:uppercase}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:24px;padding:18px;margin:12px 0;backdrop-filter:blur(14px);box-shadow:0 14px 40px rgba(60,40,140,.18);line-height:1.7}
+.txt{font-size:18.5px;line-height:1.95;margin:0}
+mark{background:linear-gradient(transparent 55%,rgba(255,111,181,.55) 55%);color:inherit;font-weight:700;padding:0 2px}
+.vt{width:100%;border-collapse:collapse;font-size:14.5px}.vt th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding:6px}.vt td{padding:10px 6px;border-top:1px dashed var(--line);vertical-align:top}.vt b{font-size:16px}.vt i{color:var(--soft)}
+.bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.bank span{padding:6px 14px;border-radius:99px;background:var(--ink);color:var(--cr);font-weight:600;font-size:13.5px}
+:root[data-theme="dark"] .bank span{color:#1c1650}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .bank span{color:#1c1650}}
+.prog{height:7px;border-radius:9px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pk),var(--lv));transition:.5s}
+.meta{display:flex;justify-content:space-between;color:var(--soft);font-weight:600;font-size:13px;margin:8px 0}
+.qq{font-size:18px;font-weight:600;line-height:1.7;margin:8px 0}
+.gap{display:inline-block;min-width:80px;border-bottom:2px dashed var(--ink);text-align:center;color:var(--pk);font-weight:700}
+.sent input,.inp{padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:rgba(255,255,255,.6);color:#1c1650;font:600 16px 'Jost'}
+.sent input{width:112px;margin:0 3px;text-align:center}.inp{width:100%}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:16px;border:1.5px solid var(--line);background:var(--glass);color:var(--ink);font:600 15.5px 'Jost';cursor:pointer;transition:.2s}
+.opt:hover:not(:disabled){transform:translateX(6px);border-color:var(--ink)}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok);animation:pop .4s}.opt.no{background:var(--no);color:#fff;border-color:var(--no);animation:shk .4s}
+@keyframes pop{50%{transform:scale(1.04)}}@keyframes shk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.exp{margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(247,243,223,.55);color:#1c1650;animation:up .4s;line-height:1.65;font-size:14.5px}
+.btn{font:600 14px 'Jost';border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:9px 20px;border-radius:99px;cursor:pointer;margin-top:10px;transition:.25s}.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--ink);color:var(--cr)}
+:root[data-theme="dark"] .btn.pri{color:#1c1650}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.pri{color:#1c1650}}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.done{text-align:center;padding:16px}.done .sc{font:400 64px 'Italiana',serif}
+.note{font-size:12.5px;color:var(--soft)}
+.end{text-align:center;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="bg" id="bg"><div class="blob" style="left:-60px"></div><div class="blob" style="right:-80px;animation-delay:-5s"></div></div><div class="grain"></div>
+<div id="bar"></div><nav id="dots"></nav>
+
+<section class="sec hero" id="s0">
+<div class="cap">DAILY ENGLISH · PART 7</div>
+<h1 class="big">Phrasal</h1><h1 class="big">Verbs</h1>
+<div class="chips" id="chips"></div>
+<button class="pill" onclick="jump(1)">LƯỚT XUỐNG ĐỂ HỌC ↓</button>
+</section>
+<section class="sec" id="s1"></section><section class="sec" id="s2"></section><section class="sec" id="s3"></section>
+<section class="sec" id="s4"><div class="rv"><div class="no">04</div><h2 class="t">Bài 1 · Điền từ vào chỗ trống</h2><p class="sub">Câu 1–20</p>
+<div class="card"><p style="margin:0 0 10px">Chọn phrasal verb thích hợp trong khung để điền. <b>Nhớ chia động từ đúng thì</b> (một số từ dùng nhiều hơn một lần).</p><div class="bank" id="bank"></div></div><div class="card" id="q1"></div></div></section>
+<section class="sec" id="s5"><div class="rv"><div class="no">05</div><h2 class="t">Bài 2 · Chọn đáp án đúng nhất</h2><p class="sub">Câu 21–40</p><div class="card" id="q2"></div></div></section>
+<section class="sec" id="s6"><div class="rv"><div class="no">06</div><h2 class="t">Bài 3 · Dịch Việt – Anh</h2><p class="sub">15 câu giao tiếp · dùng 12 phrasal verbs vừa học</p><div class="card" id="q3"></div>
+<p class="end">✦ Hoàn thành Phần 7! ✦<br><button class="btn pri" onclick="jump(0)">↑ Về đầu trang</button></p></div></section>
+
+<script>
+const V=['break down|/breɪk daʊn/|Hỏng hóc, chết máy (xe cộ, máy móc)','get on|/ɡet ɒn/|Lên (xe buýt, tàu hỏa, máy bay, xe đạp)','get off|/ɡet ɒf/|Xuống (xe buýt, tàu hỏa, máy bay, xe đạp)','drop off|/drɒp ɒf/|Thả ai đó xuống xe, ghé đưa đồ đến tận nơi','stay up|/steɪ ʌp/|Thức khuya, chưa đi ngủ','fill out|/fɪl aʊt/|Điền đầy đủ thông tin (vào biểu mẫu, đơn từ)','turn down|/tɜːrn daʊn/|Vặn nhỏ (âm lượng, nhiệt độ); hoặc từ chối (lời mời, đề nghị)','turn up|/tɜːrn ʌp/|Vặn to lên (âm lượng, nhiệt độ); hoặc xuất hiện bất ngờ','ask out|/æsk aʊt/|Mời đi hẹn hò, rủ ai đó đi ăn/đi chơi riêng','eat out|/iːt aʊt/|Đi ăn ngoài (ở nhà hàng, quán ăn)','dress up|/dres ʌp/|Ăn mặc đẹp, diện đồ lịch sự (cho dịp đặc biệt)','run into|/rʌn ˈɪntuː/|Tình cờ gặp (ai đó), hoặc gặp phải (vấn đề)'].map(s=>{const a=s.split('|');return{b:a[0],p:a[1],m:a[2]}});
+const P=[{t:'Đoạn 1: Di chuyển hằng ngày',e:'Daily Commute',x:'Yesterday morning, my motorbike suddenly [[broke down]] right before I left for work. I had to run to the bus stop and [[get on]] the earliest bus I could find. Because I was unfamiliar with the route, I asked the driver where to [[get off]] near my office. On the way home, my kind coworker offered to [[drop]] me [[off]] right in front of my house.'},
+{t:'Đoạn 2: Thói quen ở nhà',e:'Habits at Home',x:'Last night, I had to [[stay up]] until midnight to [[fill out]] several online forms for my new course. While I was working, my roommate began playing loud music, so I politely asked him to [[turn down]] the volume. Later, after I finished everything, we watched a movie together and decided to [[turn up]] the sound to enjoy the action scenes.'},
+{t:'Đoạn 3: Ăn uống & Gặp gỡ',e:'Dining & Socializing',x:'Last Friday, my boyfriend decided to [[ask]] me [[out]] for a romantic dinner to celebrate our anniversary. We rarely [[eat out]] during the week, so I was very excited to [[dress up]] in my favorite black dress. As we walked into the restaurant, we were surprised to [[run into]] two of our closest college friends sitting at the next table.'}];
+const ex=(i,cue,form)=>`<b>${V[i].b}</b>: ${V[i].m}.<br>Gợi ý: ${cue}${form||''}`;
+const F=['We don’t feel like cooking tonight, so let’s {} at that new noodle restaurant.|eat,out|9|đi ăn ngoài ở nhà hàng mới','Please {} this application form and sign your name at the bottom.|fill,out|5|điền thông tin vào đơn','My car {} on the highway yesterday, so I had to call a mechanic.|broke,down|0|xe hỏng giữa đường, “yesterday” → quá khứ','Could you {} the music? I can barely hear the lyrics!|turn,up|7|khó nghe lời bài hát → cần vặn to','You need to {} the bus at the next stop to reach the museum.|get,off|2|xuống xe ở trạm kế tiếp','I {} my old high school teacher at the supermarket this morning.|ran,into|11|tình cờ gặp thầy cũ, quá khứ','It’s a formal wedding, so everyone has to {} in suits or gowns.|dress,up|10|đám cưới trang trọng → ăn mặc đẹp','Can you {} me {} at the train station on your way to work?|drop,off|3|thả tôi xuống ga','Don’t {} too late tonight; we have an early meeting tomorrow.|stay,up|4|mai họp sớm → đừng thức khuya','Please {} the TV volume; the baby is sleeping in the next room.|turn,down|6|em bé đang ngủ → vặn nhỏ','Hurry up! We need to {} the train before the doors close.|get,on|1|lên tàu trước khi cửa đóng','Tom was nervous, but he finally decided to {} Lisa {} for dinner.|ask,out|8|rủ Lisa đi ăn tối','She had to {} the job offer because the salary was too low.|turn,down|6|từ chối lời mời làm việc','Before seeing the doctor, every new patient must {} a medical form.|fill,out|5|điền biểu mẫu y tế','The old washing machine {} again, so we have to wash clothes by hand.|broke,down|0|máy giặt lại hỏng → quá khứ','I {} until 2 AM last night to finish my presentation slides.|stayed,up|4|thức đến 2 giờ sáng, quá khứ','Guess who I {} while walking in the park yesterday afternoon!|ran,into|11|tình cờ gặp ai đó, quá khứ','My dad usually {} my little sister {} at school at 7:30 AM.|drops,off|3|bố thường đưa em xuống trường; chủ ngữ ngôi 3 → drops','You must show your ticket before you {} the train.|get,on|1|xuất vé trước khi lên tàu','We only {} on special occasions, like birthdays or anniversaries.|eat,out|9|chỉ ăn ngoài dịp đặc biệt'].map(s=>{const a=s.split('|'),A=a[1].split(','),j=A.join(' '),i=+a[2];return{k:'f',s:a[0],a:A,e:ex(i,a[3],j!=V[i].b?`<br>Dạng đã chia: <b>${j}</b> (cho phù hợp thì / chủ ngữ).`:'')}});
+const M=['The bus stopped at the central square so passengers could _______.|fill out|get off|dress up|1|2|hành khách xuống xe tại quảng trường','It’s way too quiet in here. Can you _______ the radio a little?|stay up|eat out|turn up|2|7|quá yên tĩnh → vặn to đài','He finally got the courage to _______ her _______ to a coffee shop.|ask ... out|drop ... off|break ... down|0|8|dám rủ cô ấy đi cà phê','I am exhausted today because I _______ watching movies until midnight.|ran into|got on|stayed up|2|4|mệt vì thức xem phim đến nửa đêm','We need to _______ because we are invited to a five-star restaurant.|turn down|dress up|break down|1|10|được mời nhà hàng 5 sao → ăn mặc đẹp','Our taxi _______ in the middle of the bridge during rush hour.|broke down|ate out|filled out|0|0|taxi chết máy giữa cầu','She politely _______ the invitation because she had another plan.|turned up|turned down|got off|1|6|lịch sự từ chối lời mời vì đã có kế hoạch','I wasn’t expecting to _______ my boss at the cinema last night.|drop off|stay up|run into|2|11|không ngờ tình cờ gặp sếp','Don’t forget to _______ the registration form before the deadline.|fill out|ask out|eat out|0|5|đừng quên điền đơn đăng ký','Could you _______ this package _______ at the post office for me?|drop ... off|turn ... up|get ... off|0|3|ghé thả gói hàng ở bưu điện','Let’s _______ tonight; I’m too tired to wash dishes.|dress up|break down|eat out|2|9|mệt, không muốn rửa bát → đi ăn ngoài','Make sure you _______ the right bus, number 14, not number 40.|stay up|get on|run into|1|1|lên đúng xe buýt số 14','Please _______ the air conditioner; it’s freezing in this office.|ask out|fill out|turn down|2|6|lạnh cóng → vặn nhỏ điều hòa','Half the guests didn’t _______ at the party until after 9 PM.|turn up|get off|break down|0|7|một nửa khách xuất hiện sau 9 giờ','My mom _______ me _______ right in front of the school gate every morning.|asks ... out|drops ... off|turns ... down|1|3|mẹ đưa tôi xuống trước cổng trường; chủ ngữ ngôi 3 → drops','You don’t need to _______ for a casual picnic at the park.|run into|get on|dress up|2|10|đi picnic bình thường không cần diện đồ','We have to _______ at the third station and walk five minutes.|eat out|get off|stay up|1|2|xuống ở trạm thứ ba rồi đi bộ','If you _______ late every night, you will feel tired at work.|stay up|fill out|turn up|0|4|thức khuya mỗi đêm → mệt khi làm việc','What a coincidence to _______ you here at the airport!|get off|dress up|run into|2|11|trùng hợp gặp bạn ở sân bay','Did he really _______ you _______ on a date this weekend?|break ... down|ask ... out|fill ... out|1|8|rủ đi hẹn hò cuối tuần'].map(s=>{const a=s.split('|');return{k:'m',q:a[0],o:a.slice(1,4),a:+a[4],e:ex(+a[5],a[6])}});
+const T=['Xe của tôi đã bị hỏng trên đường đi làm sáng nay.|My car broke down on the way to work this morning.|break down → quá khứ: broke down','Tối nay chúng ta đi ăn ngoài nhé?|Shall we eat out tonight?//Let’s eat out tonight?|eat out','Xin hãy vặn nhỏ nhạc xuống một chút.|Please turn down the music a little.|turn down','Tôi đã tình cờ gặp một người bạn cũ ở trung tâm thương mại.|I ran into an old friend at the shopping mall.|run into → quá khứ: ran into','Bạn cần điền đầy đủ thông tin vào mẫu đơn này.|You need to fill out this form.|fill out','Đừng thức khuya quá để xem điện thoại nhé.|Don’t stay up too late looking at your phone.|stay up','Tôi phải xuống xe buýt ở trạm tiếp theo.|I have to get off the bus at the next stop.|get off','Bạn có thể thả tôi xuống ở nhà ga không?|Can you drop me off at the station?|drop off (tách: drop me off)','Cô ấy thích ăn mặc đẹp khi đi dự tiệc.|She likes to dress up when going to a party.|dress up','Hãy vặn to âm lượng lên, tôi không nghe rõ.|Please turn up the volume; I can’t hear clearly.|turn up','Chúng tôi đã lên tàu lúc 7 giờ sáng.|We got on the train at 7 AM.|get on → quá khứ: got on','Anh ấy muốn mời cô ấy đi hẹn hò vào cuối tuần này.|He wants to ask her out this weekend.|ask out (tách: ask her out)','Anh ấy đã từ chối lời mời làm việc của công ty đó.|He turned down that company’s job offer.|turn down → quá khứ: turned down','Hôm qua tôi đã thức khuya để ôn thi.|Yesterday, I stayed up late to study for the exam.|stay up → quá khứ: stayed up','Chiếc xe buýt bất ngờ bị chết máy giữa đường.|The bus suddenly broke down in the middle of the road.|break down → quá khứ: broke down'].map(s=>{const a=s.split('|');return{k:'t',vi:a[0],en:a[1].split('//'),h:a[2]}});
+
+/* sound */
+let AC;function tone(seq,type,d){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;seq.forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.0001,t+i*d);g.gain.exponentialRampToValueAtTime(.25,t+i*d+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*d+d);o.connect(g);g.connect(AC.destination);o.start(t+i*d);o.stop(t+i*d+d+.05)})}catch(e){}}
+const good=()=>tone([523,659,784,1047],'sine',.11),bad=()=>tone([220,165],'sawtooth',.2);
+const $=s=>document.querySelector(s);
+const nm=s=>s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[^a-z' ]/g,' ').replace(/\bcannot\b/g,"can't").replace(/\s+/g,' ').trim();
+
+/* render lesson */
+$('#chips').innerHTML=V.map((v,i)=>`<span style="animation-delay:${.4+i*.06}s">${v.b}</span>`).join('');
+$('#bank').innerHTML=V.map(v=>`<span>${v.b}</span>`).join('');
+P.forEach((p,k)=>{$('#s'+(k+1)).innerHTML=`<div class="rv"><div class="no">0${k+1}</div><h2 class="t">${p.t}</h2><p class="sub">${p.e}</p><div class="card"><p class="txt">${p.x.replace(/\[\[(.*?)\]\]/g,'<mark>$1</mark>')}</p></div><div class="card"><table class="vt"><tr><th>Phrasal verb</th><th>Ý nghĩa &amp; cách dùng</th></tr>${V.slice(k*4,k*4+4).map(v=>`<tr><td><b>${v.b}</b><br><i>${v.p}</i></td><td>${v.m}</td></tr>`).join('')}</table></div></div>`});
+
+/* quiz */
+function quiz(el,items){let i=0,s=0;(function show(){
+if(i>=items.length){const r=s/items.length;el.innerHTML=`<div class="done"><div class="sc">${s}/${items.length}</div><p>${r>=.8?'Xuất sắc! 🌸':r>=.5?'Khá tốt, cố thêm nhé!':'Ôn lại bài rồi thử lại nhé!'}</p><button class="btn pri">Làm lại</button></div>`;el.querySelector('button').onclick=()=>{i=0;s=0;show()};if(r>=.5)good();return}
+const it=items[i],last=i+1<items.length?'Câu tiếp ➜':'Xem kết quả';
+let h=`<div class="prog"><i style="width:${i/items.length*100}%"></i></div><div class="meta"><span>Câu ${i+1}/${items.length}</span><span>Điểm: ${s}</span></div>`;
+if(it.k=='m'){let g=0;h+=`<div class="qq">${it.q.replace(/_{3,}/g,()=>`<span class="gap" id="g${g++}">…</span>`)}</div>`+it.o.map((o,k)=>`<button class="opt">${'ABC'[k]}. ${o}</button>`).join('')+'<div id="ex"></div>';el.innerHTML=h;
+const bs=el.querySelectorAll('.opt');bs.forEach((b,k)=>b.onclick=()=>{bs.forEach(x=>x.disabled=true);const ok=k==it.a;ok?(s++,good(),b.classList.add('ok')):(bad(),b.classList.add('no'),bs[it.a].classList.add('ok'));
+it.o[it.a].split(' ... ').forEach((p,j)=>{const gp=el.querySelector('#g'+j);if(gp)gp.textContent=p});
+el.querySelector('#ex').innerHTML=`<div class="exp">${ok?'✅ Chính xác!':'❌ Chưa đúng.'} Đáp án: <b>${'ABC'[it.a]}. ${it.o[it.a]}</b><br>${it.e}</div><button class="btn pri" id="nx">${last}</button>`;el.querySelector('#nx').onclick=()=>{i++;show()}});return}
+h+=it.k=='f'?`<div class="qq sent">${it.s.replace(/\{\}/g,'<input autocomplete="off" autocapitalize="off" spellcheck="false">')}</div>`:`<div class="qq">🇻🇳 ${it.vi}</div><input class="inp" placeholder="Viết câu tiếng Anh..." autocomplete="off" spellcheck="false">`;
+h+=`<div class="row"><button class="btn pri" id="ck">Kiểm tra</button><button class="btn" id="sh">Xem đáp án</button></div><div id="ex"></div>`;el.innerHTML=h;
+const ins=[...el.querySelectorAll('input')],exd=el.querySelector('#ex');let fin=false;ins[0].focus({preventScroll:true});
+const fn=ok=>{if(fin)return;fin=true;ins.forEach(x=>x.disabled=true);ok?(s++,good()):bad();let body;
+if(it.k=='f'){let k=0;body=`Đáp án: ${it.s.replace(/\{\}/g,()=>`<b>${it.a[k++]}</b>`)}<br>${it.e}`}else body=`Đáp án gợi ý: <b>${it.en[0]}</b>${it.en.length>1?'<br>Cách viết khác: '+it.en.slice(1).join(' / '):''}<br>🔑 Cụm cần dùng: ${it.h}`;
+exd.innerHTML=`<div class="exp">${ok?'✅ Chính xác!':'💡 Chưa khớp.'} ${body}</div><button class="btn pri" id="nx">${last}</button>`;exd.querySelector('#nx').onclick=()=>{i++;show()}};
+const chk=()=>{if(ins.some(x=>!x.value.trim()))return;fn(it.k=='f'?ins.every((x,k)=>nm(x.value)==it.a[k]):it.en.some(e=>nm(e)==nm(ins[0].value)))};
+el.querySelector('#ck').onclick=chk;el.querySelector('#sh').onclick=()=>fn(false);ins.forEach(x=>x.onkeydown=e=>{if(e.key=='Enter')chk()})})()}
+quiz($('#q1'),F);quiz($('#q2'),M);quiz($('#q3'),T);
+
+/* scroll fx */
+const secs=[...document.querySelectorAll('.sec')],names=['Mở đầu','Đoạn 1','Đoạn 2','Đoạn 3','Bài 1','Bài 2','Bài 3'];
+$('#dots').innerHTML=secs.map((s,i)=>`<button title="${names[i]}" aria-label="${names[i]}" onclick="jump(${i})"></button>`).join('');
+function jump(i){secs[i].scrollIntoView({behavior:'smooth'})}
+function onScroll(){const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight||1)*100+'%';let c=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.5)c=i});document.querySelectorAll('#dots button').forEach((b,i)=>b.classList.toggle('on',i==c))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.05});document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+[[190,'left:-70px;top:10px','-30deg'],[270,'right:-100px;top:-50px','25deg'],[80,'left:38%;top:5%','10deg']].forEach(l=>{const d=document.createElement('div');d.className='lt';d.style.cssText=`width:${l[0]}px;height:${l[0]}px;${l[1]};--r:${l[2]}`;d.innerHTML=[-64,-32,0,32,64].map(a=>`<i style="transform:rotate(${a}deg)"></i>`).join('');$('#bg').appendChild(d)});
+for(let i=0;i<10;i++){const s=document.createElement('span');s.className='sp';s.textContent='✦';s.style.cssText=`left:${Math.random()*95}%;top:${Math.random()*90}%;font-size:${10+Math.random()*18}px;animation-delay:${-Math.random()*4}s`;$('#bg').appendChild(s)}
+</script>
+</body>
+</html>
